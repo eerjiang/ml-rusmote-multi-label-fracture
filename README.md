@@ -21,6 +21,11 @@ The raw NHANES data are publicly available from the [CDC NHANES website](https:/
 | `MSFRAM.R` | Script for the MSFRAM model, including performance evaluation and comparison with the FRAX model. |
 | `Related resources (NHANES).txt` | Reference materials and resources used during NHANES data preparation. |
 | `Variable description (NHANES).txt` | Description of variables included in the analysis dataset. |
+| `pred_results.zip` | Prediction results of two hold-out sets of Ireland and NHANES. |
+| `tbl_bootstrap1000_7algo_3clf_ireland.csv` | Bootstrap results of Ireland dataset. |
+| `tbl_bootstrap1000_7algo_3clf_nhanes.csv` | Bootstrap results of NHANES dataset. |
+| `bootstrap.R` | Script for Bootstrap method. |
+| `combination_paired_bootstrap_holm.R` | Script for combination-level paired bootstrap test + Holm-Bonferroni adjustment. |
 
 
 ## Requirements
